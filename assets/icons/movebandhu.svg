@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40">
+  <defs>
+    <linearGradient id="instagram" x1="5" x2="35" y1="35" y2="5" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f8b23b"/>
+      <stop offset=".52" stop-color="#e34287"/>
+      <stop offset="1" stop-color="#9146c8"/>
+    </linearGradient>
+  </defs>
+  <rect x="3" y="3" width="34" height="34" rx="10" fill="url(#instagram)"/>
+  <path d="m12 27 5-15h3l-5 15h-3Zm8 0 5-15h3l-5 15h-3Z" fill="#fff"/>
+  <path d="m25 27 4-12h3l-4 12h-3Z" fill="#fff"/>
+</svg>

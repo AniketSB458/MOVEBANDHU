@@ -367,6 +367,7 @@ export async function initMovingTeamScene() {
     sceneWrap.classList.add("webgl-ready");
     scheduleRender();
   } catch (error) {
+    sceneWrap.classList.add("webgl-failed");
     console.warn("MoveBandhu 3D moving-team scene unavailable; showing the static photo.", error);
   }
 }

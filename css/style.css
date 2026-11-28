@@ -132,9 +132,10 @@ html[lang="mr"] .hero h1, html[lang="mr"] h2, html[lang="hi"] .hero h1, html[lan
 .hero-visual { position: relative; min-width: 0; height: 530px; }
 .scene-wrap { position: absolute; z-index: 2; inset: 0; }
 .scene-wrap canvas { display: block; width: 100%; height: 100%; }
-.scene-fallback { position: absolute; inset: 0; display: grid; place-items: center; }
+.scene-fallback { position: absolute; inset: 0; display: none; place-items: center; }
 .scene-fallback img { width: 100%; height: 100%; object-fit: cover; border-radius: 12px 4px; }
-.scene-wrap.webgl-ready .scene-fallback { display: none; }
+body:not(.js-ready) .scene-fallback,
+.scene-wrap.webgl-failed .scene-fallback { display: grid; }
 .visual-orbit { position: absolute; z-index: 0; border: 1px solid rgba(211, 96, 153, .13); border-radius: 50%; transform: rotate(-26deg); will-change: transform; pointer-events: none; }
 .orbit-one { top: 80px; left: 2%; width: 480px; height: 255px; animation: orbit-float-1 12s ease-in-out infinite alternate; }
 .orbit-two { top: 132px; left: 8%; width: 405px; height: 205px; border-style: dashed; opacity: .56; animation: orbit-float-2 9s ease-in-out infinite alternate; }
